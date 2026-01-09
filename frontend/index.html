@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>🚀 Smart Task Manager</h1>
+        <button id="themeToggle" type="button">🌙</button>
+    </header>
+
+    <p class="subtitle">Professional task management system</p>
+
+    <div class="task-form glass">
+        <input id="title" placeholder="Task title">
+        <textarea id="description" placeholder="Task description"></textarea>
+
+        <div class="row">
+            <select id="priority">
+                <option value="low">🟢 Low</option>
+                <option value="medium" selected>🟠 Medium</option>
+                <option value="high">🔴 High</option>
+            </select>
+            <button id="addTaskBtn" type="button">➕ Add</button>
+        </div>
+    </div>
+
+    <div class="stats glass">
+        <span id="total"></span>
+        <span id="done"></span>
+    </div>
+
+    <div class="board">
+        <div class="column glass">
+            <h2>📝 To-do</h2>
+            <ul id="todoList"></ul>
+        </div>
+
+        <div class="column glass">
+            <h2>✅ Done</h2>
+            <ul id="doneList"></ul>
+        </div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
